@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Vida Sana: hábitos saludables y bienestar">
+  <title>Vida Sana | Salud y bienestar</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header id="inicio">
+    <nav class="nav contenedor" aria-label="Navegación principal">
+      <a class="marca" href="#inicio">♥ Vida Sana</a>
+      <button id="botonMenu" class="menu-toggle" aria-expanded="false" aria-controls="menu">☰ Menú</button>
+      <ul id="menu">
+        <li><a href="#habitos">Hábitos</a></li>
+        <li><a href="#calculadora">Calculadora IMC</a></li>
+        <li><a href="#preguntas">Preguntas</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+      <button id="botonTema" class="tema" type="button">🌙 Modo oscuro</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="contenedor hero-grid">
+        <div>
+          <p class="eyebrow">Bienestar cotidiano</p>
+          <h1>Cuida tu cuerpo,<br><em>transforma tu vida.</em></h1>
+          <p>Pequeños hábitos sostenibles pueden aportar a tu bienestar físico y emocional.</p>
+          <a class="boton" href="#habitos">Conoce los hábitos</a>
+        </div>
+        <div class="ilustracion" role="img" aria-label="Ilustración decorativa de una hoja y un corazón">
+          <span>✿</span>
+          <b>Tu bienestar<br>empieza hoy</b>
+        </div>
+      </div>
+    </section>
+
+    <section id="habitos" class="seccion contenedor">
+      <p class="eyebrow">Paso a paso</p>
+      <h2>Hábitos para una vida saludable</h2>
+      <p class="intro">Ideas generales de autocuidado. Consulta a profesionales para orientación individual.</p>
+      <div class="tarjetas">
+        <article class="tarjeta">
+          <span>🥗</span>
+          <h3>Alimentación variada</h3>
+          <p>Incluye alimentos diversos y prioriza frutas, verduras, legumbres y agua según tus necesidades.</p>
+        </article>
+        <article class="tarjeta">
+          <span>🚶</span>
+          <h3>Movimiento diario</h3>
+          <p>Busca actividades que disfrutes y adapta su duración e intensidad a tu condición física.</p>
+        </article>
+        <article class="tarjeta">
+          <span>🌙</span>
+          <h3>Descanso reparador</h3>
+          <p>Mantén rutinas de sueño y procura un ambiente tranquilo antes de dormir.</p>
+        </article>
+        <article class="tarjeta">
+          <span>🧘</span>
+          <h3>Bienestar emocional</h3>
+          <p>Reserva pausas, conecta con personas de confianza y pide apoyo cuando lo necesites.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="calculadora" class="seccion bloque">
+      <div class="contenedor calc-grid">
+        <div>
+          <p class="eyebrow">Herramienta educativa</p>
+          <h2>Calculadora de IMC</h2>
+          <p>El IMC es una referencia general, no un diagnóstico médico; su interpretación depende de cada persona.</p>
+        </div>
+        <form id="formularioIMC" class="panel">
+          <label for="peso">Peso (kg)</label>
+          <input id="peso" type="number" min="1" max="500" step="0.1" required>
+          <label for="estatura">Estatura (cm)</label>
+          <input id="estatura" type="number" min="50" max="250" step="0.1" required>
+          <div class="acciones">
+            <button class="boton" type="submit">Calcular</button>
+            <button class="boton secundario" type="reset">Limpiar</button>
+          </div>
+          <p id="mensajeError" class="error" role="alert"></p>
+          <div class="resultado-imc" id="resultadoIMC" aria-live="polite">
+            <p class="resultado-numero" id="resultadoNumero">--</p>
+            <p class="resultado-categoria" id="resultadoCategoria">Tu resultado aparecerá aquí</p>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section id="preguntas" class="seccion contenedor">
+      <p class="eyebrow">Resolvemos dudas</p>
+      <h2>Preguntas frecuentes</h2>
+      <div class="faq">
+        <details>
+          <summary>¿El IMC diagnostica mi estado de salud?</summary>
+          <p>No. Es una medida orientativa y no reemplaza la valoración profesional.</p>
+        </details>
+        <details>
+          <summary>¿Debo cambiar todo de una vez?</summary>
+          <p>Puedes empezar con cambios pequeños y realistas.</p>
+        </details>
+        <details>
+          <summary>¿Qué hago si tengo una condición médica?</summary>
+          <p>Consulta con un profesional antes de iniciar cambios importantes.</p>
+        </details>
+      </div>
+    </section>
+
+    <section id="contacto" class="seccion bloque">
+      <div class="contenedor contacto-grid">
+        <div>
+          <p class="eyebrow">Escríbenos</p>
+          <h2>Contacto</h2>
+          <p>Formulario demostrativo con respuesta local; no envía información a un servidor.</p>
+        </div>
+        <form id="formularioContacto" class="panel">
+          <label for="nombre">Nombre</label>
+          <input id="nombre" autocomplete="name" required>
+          <label for="email">Correo electrónico</label>
+          <input id="email" type="email" autocomplete="email" required>
+          <label for="mensaje">Mensaje</label>
+          <textarea id="mensaje" rows="4" required></textarea>
+          <button class="boton" type="submit">Enviar mensaje</button>
+          <p id="mensajeExito" class="mensaje-exito" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="contenedor">
+      <a href="#inicio">Vida Sana</a>
+      <p>Proyecto académico de Programación Web · CUN · 2026</p>
+      <small>Contenido educativo. No sustituye la asesoría médica.</small>
+    </div>
+  </footer>
+
+  <button class="boton-arriba" id="botonArriba" aria-label="Volver al inicio">↑</button>
+</body>
+</html>
